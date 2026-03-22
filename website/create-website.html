@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Request a custom website from LaunchPad AI. Tell us about your business and website needs. Starting at $100.">
+  <meta name="keywords" content="request website, custom website, website quote, LaunchPad AI">
+  <title>Create Your Website - LaunchPad AI</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Header & Navigation -->
+  <header>
+    <nav>
+      <div class="logo">
+        <span>🚀</span>
+        <span>LaunchPad AI</span>
+      </div>
+      <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="create-website.html">Create Website</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Let's Create Your Website</h1>
+    <p>Tell us about your vision and we'll bring it to life</p>
+  </section>
+
+  <!-- Main Content -->
+  <div class="container">
+    <section>
+      <h2>Website Request Form</h2>
+      <p style="text-align: center; color: var(--text-light); margin-bottom: 2rem;">
+        Fill out the form below to get started. We'll review your request and get back to you within 24-48 hours with a detailed proposal.
+      </p>
+
+      <div class="form-container">
+        <form id="website-request-form" onsubmit="handleFormSubmit(event)">
+          <!-- Contact Information -->
+          <div class="form-group">
+            <label for="name">Your Name *</label>
+            <input type="text" id="name" name="name" required placeholder="John Doe">
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email" required placeholder="john@example.com">
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="(555) 123-4567">
+          </div>
+
+          <!-- Business Information -->
+          <div class="form-group">
+            <label for="business-name">Business Name *</label>
+            <input type="text" id="business-name" name="business-name" required placeholder="Your Business Name">
+          </div>
+
+          <div class="form-group">
+            <label for="business-type">Type of Business *</label>
+            <input type="text" id="business-type" name="business-type" required placeholder="e.g., Restaurant, Retail, Service Provider">
+          </div>
+
+          <!-- Website Requirements -->
+          <div class="form-group">
+            <label for="website-description">What should your website have? *</label>
+            <textarea
+              id="website-description"
+              name="website-description"
+              required
+              placeholder="Describe what you want your website to include. For example:&#10;- About us page&#10;- Services or products listing&#10;- Contact form&#10;- Photo gallery&#10;- Customer testimonials&#10;- etc."
+            ></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="website-look">What should your website look like? *</label>
+            <textarea
+              id="website-look"
+              name="website-look"
+              required
+              placeholder="Describe the style and design you're looking for. For example:&#10;- Colors you prefer (your brand colors)&#10;- Modern/Classic/Minimal/Bold style&#10;- Any websites you like as reference&#10;- Mood or feeling you want to convey"
+            ></textarea>
+          </div>
+
+          <!-- Additional Information -->
+          <div class="form-group">
+            <label for="existing-website">Do you have an existing website?</label>
+            <input type="text" id="existing-website" name="existing-website" placeholder="Enter URL if yes">
+          </div>
+
+          <div class="form-group">
+            <label for="timeline">Desired Launch Date</label>
+            <input type="text" id="timeline" name="timeline" placeholder="e.g., Within 2 weeks, By end of month">
+          </div>
+
+          <div class="form-group">
+            <label for="additional-info">Additional Information or Questions</label>
+            <textarea
+              id="additional-info"
+              name="additional-info"
+              placeholder="Anything else you'd like us to know?"
+              rows="4"
+            ></textarea>
+          </div>
+
+          <button type="submit">Submit Request</button>
+        </form>
+      </div>
+
+      <!-- Information Section -->
+      <section style="margin-top: 3rem;">
+        <h2>What Happens Next?</h2>
+        <div class="features-grid">
+          <div class="feature-card">
+            <h3><span class="feature-icon">📧</span> We Review Your Request</h3>
+            <p>Our team will carefully review your requirements and vision for your website.</p>
+          </div>
+          <div class="feature-card">
+            <h3><span class="feature-icon">💬</span> We Contact You</h3>
+            <p>We'll reach out via email within 24-48 hours to discuss details and provide a quote.</p>
+          </div>
+          <div class="feature-card">
+            <h3><span class="feature-icon">🚀</span> We Build Your Site</h3>
+            <p>Once approved, we'll start building your custom website with regular updates.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pricing Information -->
+      <section style="margin-top: 3rem;">
+        <h2>Pricing Information</h2>
+        <div class="feature-card">
+          <h3 style="color: var(--success-color);">Starting at $100</h3>
+          <ul style="list-style: none; padding: 0; margin-top: 1rem;">
+            <li style="padding: 0.5rem 0;">✅ No subscription fees</li>
+            <li style="padding: 0.5rem 0;">✅ You own the website and all rights</li>
+            <li style="padding: 0.5rem 0;">✅ Hosting included on Netlify</li>
+            <li style="padding: 0.5rem 0;">✅ Code hosted on GitHub</li>
+            <li style="padding: 0.5rem 0;">✅ Mobile-friendly responsive design</li>
+            <li style="padding: 0.5rem 0;">✅ Google searchable (SEO optimized)</li>
+            <li style="padding: 0.5rem 0;">✅ Follow-up changes available at discount</li>
+          </ul>
+        </div>
+      </section>
+    </section>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 LaunchPad AI. Affordable websites, created by AI, powered by kids.</p>
+    <p>Professional websites for small businesses - You own it, we build it.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
